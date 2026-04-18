@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Awad Gazette — Collected Writings of Mohammed Awad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="room">
+    <div class="ambient-dust"></div>
+
+    <header class="masthead-bar">
+      <div class="masthead-inner">
+        <span class="edition">Vol. I · Special Keepsake Edition</span>
+        <span class="dateline" id="today-date"></span>
+        <span class="price">A Gift From Your Family</span>
+      </div>
+    </header>
+
+    <main class="book-stage">
+      <div class="book" id="book" aria-label="Animated flipbook of Mohammed Awad's articles">
+        <!-- Pages are injected by JS -->
+      </div>
+
+      <div class="controls" role="group" aria-label="Book navigation">
+        <button id="prev-btn" class="ctrl-btn" aria-label="Previous page">‹ Prev</button>
+        <button id="toc-btn" class="ctrl-btn" aria-label="Open table of contents">☰ Contents</button>
+        <span class="page-indicator" id="page-indicator">Page 1</span>
+        <button id="auto-btn" class="ctrl-btn" aria-label="Auto-play pages">▶ Auto</button>
+        <button id="next-btn" class="ctrl-btn" aria-label="Next page">Next ›</button>
+      </div>
+    </main>
+
+    <aside class="toc-drawer" id="toc-drawer" aria-hidden="true">
+      <div class="toc-inner">
+        <h2 class="toc-title">Table of Contents</h2>
+        <p class="toc-sub">Click a chapter to turn to that page.</p>
+        <ol class="toc-list" id="toc-list"></ol>
+        <button class="toc-close" id="toc-close">Close</button>
+      </div>
+    </aside>
+  </div>
+
+  <script src="data/articles.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>
